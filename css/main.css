@@ -2561,7 +2561,7 @@ header.header {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #aa7c88;
+  background: #2a9378;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
